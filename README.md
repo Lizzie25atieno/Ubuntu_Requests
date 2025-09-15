@@ -2,7 +2,7 @@
 
 The Ubuntu Image Fetcher is a simple Python program inspired by the Ubuntu philosophy “I am because we are.” It allows users to download images from the internet and save them neatly in a local folder for later use and sharing.
 
-##About
+## About
 
 This tool reflects Ubuntu values:
 1. Community: Connects to the global web to fetch shared images.
